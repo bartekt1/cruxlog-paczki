@@ -2,6 +2,10 @@
 
 Paczki skał i dróg do pobrania w aplikacji Cruxlog (Ustawienia › Paczki skał). Wszystkie dane są własne, zebrane w terenie, bez treści z przewodników i serwisów.
 
+**Prawa:** baza jest własnością autora Cruxloga i jest chroniona jako baza danych. Udostępniono ją tylko do pobierania paczek w aplikacji Cruxlog. Kopiowanie bazy lub jej części i używanie danych w innych aplikacjach, serwisach, przewodnikach czy mapach wymaga pisemnej zgody (szczegóły: `LICENSE`, kontakt: cruxlogger@gmail.com).
+
+*This database is the property of the author of Cruxlog and is published only for the Cruxlog app. Copying it or using its data elsewhere requires written permission (see `LICENSE`).*
+
 ## Co tu jest
 
 - `baza/baza.csv` – **cała baza skał w jednym pliku**, we wzorze Cruxlog (jeden wiersz = jedna droga; opis kolumn: `docs/IMPORT.md` w repozytorium aplikacji). Kolejność kolumn dowolna, liczą się nazwy nagłówków.
