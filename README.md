@@ -1,14 +1,14 @@
-# Paczki skał Cruxlog
+# Paczki skał CragNote
 
-Paczki skał i dróg do pobrania w aplikacji Cruxlog (Ustawienia › Paczki skał). Wszystkie dane są własne, zebrane w terenie, bez treści z przewodników i serwisów.
+Paczki skał i dróg do pobrania w aplikacji CragNote (dawniej Cruxlog; Ustawienia › Paczki skał). Wszystkie dane są własne, zebrane w terenie, bez treści z przewodników i serwisów.
 
-**Prawa:** baza jest własnością autora Cruxloga i jest chroniona jako baza danych. Udostępniono ją tylko do pobierania paczek w aplikacji Cruxlog. Kopiowanie bazy lub jej części i używanie danych w innych aplikacjach, serwisach, przewodnikach czy mapach wymaga pisemnej zgody (szczegóły: `LICENSE`, kontakt: cruxlogger@gmail.com).
+**Prawa:** baza jest własnością autora CragNote i jest chroniona jako baza danych. Udostępniono ją tylko do pobierania paczek w aplikacji CragNote. Kopiowanie bazy lub jej części i używanie danych w innych aplikacjach, serwisach, przewodnikach czy mapach wymaga pisemnej zgody (szczegóły: `LICENSE`, kontakt: kontakt@cragnote.app).
 
-*This database is the property of the author of Cruxlog and is published only for the Cruxlog app. Copying it or using its data elsewhere requires written permission (see `LICENSE`).*
+*This database is the property of the author of CragNote and is published only for the CragNote app. Copying it or using its data elsewhere requires written permission (see `LICENSE`).*
 
 ## Co tu jest
 
-- `baza/baza.csv` – **cała baza skał w jednym pliku**, we wzorze Cruxlog (jeden wiersz = jedna droga; opis kolumn: `docs/IMPORT.md` w repozytorium aplikacji). Kolejność kolumn dowolna, liczą się nazwy nagłówków.
+- `baza/baza.csv` – **cała baza skał w jednym pliku**, we wzorze CragNote (jeden wiersz = jedna droga; opis kolumn: `docs/IMPORT.md` w repozytorium aplikacji). Kolejność kolumn dowolna, liczą się nazwy nagłówków.
 - `paczki/` – paczki zbudowane automatycznie: **jedna paczka = jedna grupa skał** (pierwszy poziom kolumny Grupa, np. Kamieniec). Skały bez grupy trafiają do paczki „<Rejon> – pozostałe skały”.
 - `index.json` – spis paczek, który czyta aplikacja.
 - `NASTEPNE_NUMERY.txt` – następne wolne numery skały i drogi.
