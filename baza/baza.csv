@@ -4,9 +4,9 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Gdy niebo granat ści
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Thorin Dębowa Tarcza;droga;VI.4+;kr;12;4;;;;;;;;;sk-0001;dr-0003
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Dębowe Mocne;droga;VI.5/5+;kr;12;4;;;;;;;;;sk-0001;dr-0004
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Błysk martwego horyzontu;droga;VI.5+/6;kr;14;6;;;;;;;;;sk-0001;dr-0005
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Bombą w parlament;droga;VI.2+;kr;10;5;;;;49.742282;21.784535;tak;;;sk-0002;dr-0006
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Brzoza morderca;droga;VI.2+;kr;10;6;;;;49.742282;21.784535;tak;;;sk-0002;dr-0007
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Sztuczna mgła;droga;VI.5;kr;10;5;;;;49.742282;21.784535;tak;;;sk-0002;dr-0008
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Bombą w parlament;droga;VI.2+;kr;10;5;;;;49.742339;21.784447;;;;sk-0002;dr-0006
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Brzoza morderca;droga;VI.2+;kr;10;6;;;;49.742339;21.784447;;;;sk-0002;dr-0007
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Sztuczna mgła;droga;VI.5;kr;10;5;;;;49.742339;21.784447;;;;sk-0002;dr-0008
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Kancik mutancik;droga;VI.1;kr;8;2;;;;49.742543;21.78509;;;;sk-0003;dr-0009
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Bulinki;droga;VI.1+;kr;8;3;;;;;;;;;sk-0003;dr-0010
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Muminki;droga;VI.1+;kr;8;3;;;;;;;;;sk-0003;dr-0011
@@ -117,14 +117,14 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Happy Dog;dr
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Batman;droga;VI.1+;kr;18;4;;;;;;;;;sk-0009;dr-0116
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Tuf uff uff;droga;VI.1+;kr;14;5;;;;;;;;;sk-0009;dr-0117
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Dziecinada;droga;VI.2;kr;18;9;;;;;;;;;sk-0009;dr-0118
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Ośmiolatek, czyli ślady Agaty;droga;V;kr;8;;;;;49.742927;21.785238;tak;;;sk-0010;dr-0119
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Tarciowy Filarek;droga;VI+;kr;10;;;;;;;;;;sk-0010;dr-0120
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Syndrom Machnickiego;droga;VI.1;kr;8;;;;;;;;;;sk-0010;dr-0121
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Na pocieszenie;droga;VI.2;kr;8;3;;;;;;;;;sk-0010;dr-0122
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Copoceby;droga;VI.3;kr;8;4;;;;;;;;;sk-0010;dr-0123
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Rota dydaktyczna;droga;VI.3+;kr;8;4;;;;;;;;;sk-0010;dr-0124
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Camyenecz;droga;VI.4;kr;8;4;;;;;;;;;sk-0010;dr-0125
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Wóz drabiniasty;droga;VI.4+;kr;8;3;;;;;;;;;sk-0010;dr-0126
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Ośmiolatek, czyli ślady Agaty;droga;V;kr;8;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0119
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Tarciowy Filarek;droga;VI+;kr;10;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0120
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Syndrom Machnickiego;droga;VI.1;kr;8;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0121
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Na pocieszenie;droga;VI.2;kr;8;3;;;;49.742448;21.785273;tak;;;sk-0010;dr-0122
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Copoceby;droga;VI.3;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0123
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Rota dydaktyczna;droga;VI.3+;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0124
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Camyenecz;droga;VI.4;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0125
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Wóz drabiniasty;droga;VI.4+;kr;8;3;;;;49.742448;21.785273;tak;;;sk-0010;dr-0126
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Północna rynna;droga;III;kr;12;;;;;49.742519;21.785238;;;;sk-0011;dr-0127
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Północna rysa;droga;V+;kr;12;4;;;;;;;;;sk-0011;dr-0128
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Środkowa rysa;droga;V+;kr;15;5;;;;;;;;;sk-0011;dr-0129
@@ -147,10 +147,10 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Netherworl
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Grunwald 1410;droga;VI.5;kr;17;7;;;;;;;;;sk-0011;dr-0146
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Kałakuniu;droga;VI.5;kr;10;5;;;;;;;;;sk-0011;dr-0147
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;No Land;droga;VI.5+;kr;16;7;;;;;;;;;sk-0011;dr-0148
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Zbaraż;droga;V;kr;8;3;;;;49.741389;21.795556;tak;;;sk-0012;dr-0149
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Rysa z Garażu;droga;VI-;kr;8;3;;;;;;;;;sk-0012;dr-0150
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Kamikadze boski wiatr;droga;VI.1+;kr;8;2;;;;;;;;;sk-0012;dr-0151
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Slum Dunk;droga;VI.2;kr;8;3;;;;;;;;;sk-0012;dr-0152
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Zbaraż;droga;V;kr;8;3;;;;49.741517;21.794155;;;;sk-0012;dr-0149
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Rysa z Garażu;droga;VI-;kr;8;3;;;;49.741517;21.794155;;;;sk-0012;dr-0150
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Kamikadze boski wiatr;droga;VI.1+;kr;8;2;;;;49.741517;21.794155;;;;sk-0012;dr-0151
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Garaż;;Slum Dunk;droga;VI.2;kr;8;3;;;;49.741517;21.794155;;;;sk-0012;dr-0152
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Tandemowe zacięcie;droga;VI-;kr;12;6;;;;49.741542;21.79552;;;;sk-0013;dr-0153
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Bezbolesław Nieśmiały;droga;VI+;kr;8;3;;;;;;;;;sk-0013;dr-0154
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Borsukologgia;droga;VI;kr;8;3;;;;;;;;;sk-0013;dr-0155
@@ -160,96 +160,96 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Woszabylnyk;dr
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Wykopaliska;droga;VI.1+;kr;8;3;;;;;;;;;sk-0013;dr-0159
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Bolesław Śmiały;droga;VI.2+;kr;8;3;;;;;;;;;sk-0013;dr-0160
 Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Mnich;;Wariant XYZ;droga;VI.4;kr;10;5;;;;;;;;;sk-0013;dr-0161
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Mięso oswojone;droga;VI.1;kr;12;5;;;;49.741389;21.795556;tak;;;sk-0014;dr-0162
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Płetwal Błękitny;droga;VI.1/1+;kr;12;5;;;;;;;;;sk-0014;dr-0163
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Dzikie mięso;droga;VI.2+;kr;12;5;;;;;;;;;sk-0014;dr-0164
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Wolwąs;droga;V-;kr;14;7;;;;49.741389;21.795556;tak;;;sk-0015;dr-0165
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Paweł z Triasu;droga;V;kr;14;6;;;;;;;;;sk-0015;dr-0166
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Nieświęty Piotr;droga;V-;kr;14;5;;;;;;;;;sk-0015;dr-0167
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Bajka o naleśniku;droga;VI-;kr;14;6;;;;;;;;;sk-0015;dr-0168
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Człowiek Karton;droga;VI.1;kr;12;4;;;;;;;;;sk-0015;dr-0169
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Ktoś mi tam wlazł;droga;VI.1/1+;kr;14;5;;;;;;;;;sk-0015;dr-0170
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Losy Państwowe;droga;VI.1;kr;14;6;;;;;;;;;sk-0015;dr-0171
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Halama se tu wali rum;droga;VI.1+;kr;12;5;;;;;;;;;sk-0015;dr-0172
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Pan Chwytak;droga;VI.1+;kr;12;5;;;;;;;;;sk-0015;dr-0173
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Stukmistrz;droga;VI.2;kr;14;6;;;;;;;;;sk-0015;dr-0174
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Nie wpadaj w depresję;droga;VI.2+;kr;12;6;;;;;;;;;sk-0015;dr-0175
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Końcówka od konewki;droga;VI.3;kr;14;5;;;;;;;;;sk-0015;dr-0176
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Sprawiasz przykrość;droga;VI.3+;kr;12;5;;;;;;;;;sk-0015;dr-0177
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Znieczulica;droga;VI.3+;kr;13;5;;;;;;;;;sk-0015;dr-0178
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Żule Mi;droga;VI.3+;kr;14;6;;;;;;;;;sk-0015;dr-0179
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Konewka;droga;VI.3+;kr;14;5;;;;;;;;;sk-0015;dr-0180
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Gabinet dentystyczny;droga;VI.5;kr;12;6;;;;;;;;;sk-0015;dr-0181
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Dominikana;droga;VI.2/2+;kr;10;4;;;;49.741389;21.795556;tak;;;sk-0016;dr-0182
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Zarządzanie bezwładnością;droga;VI.4/4+;kr;10;4;;;;;;;;;sk-0016;dr-0183
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Dominacja;droga;VI.4+;kr;10;4;;;;;;;;;sk-0016;dr-0184
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Zacięcie bez bloku;droga;V-;kr;7;;;;;49.741389;21.795556;tak;;;sk-0017;dr-0185
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Szczypta tchu na mchu;droga;VI.1;kr;10;3;;;;;;;;;sk-0017;dr-0186
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Pozwolenie na korzenie;droga;VI.2;kr;10;5;;;;;;;;;sk-0017;dr-0187
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Bez pozwolenia;droga;VI.2+;kr;10;6;;;;;;;;;sk-0017;dr-0188
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Apsu;droga;VI.3;kr;10;5;;;;;;;;;sk-0017;dr-0189
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Tiamat;droga;VI.3/3+;kr;12;6;;;;;;;;;sk-0017;dr-0190
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Kampus uniwersytecki;droga;VI.3+;kr;10;4;;;;;;;;;sk-0017;dr-0191
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Ciążnica;droga;VI.4/4+;kr;10;5;;;;;;;;;sk-0017;dr-0192
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Gilgamech;droga;VI.4;kr;10;4;;;;;;;;;sk-0017;dr-0193
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Enuma Elisz;droga;VI.4;kr;10;4;;;;;;;;;sk-0017;dr-0194
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Kostka cukru;droga;VI-;kr;6;2;;;;49.741389;21.795556;tak;;;sk-0018;dr-0195
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Dziurkacz;droga;VI.1;kr;6;2;;;;;;;;;sk-0018;dr-0196
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Kontuzja masy;droga;VI.2+;kr;6;2;;;;;;;;;sk-0018;dr-0197
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Despero;droga;VI.3;kr;6;3;;;;;;;;;sk-0018;dr-0198
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Apokaliptyczna rzeź;droga;VI.4;kr;6;2;;;;;;;;;sk-0018;dr-0199
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zdechły lis;droga;IV-;kr;10;3;;;;49.741389;21.795556;tak;;;sk-0019;dr-0200
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zło cień;droga;VI;kr;;2;;;;;;;;;sk-0019;dr-0201
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zło to;droga;VI.1+;kr;;3;;;;;;;;;sk-0019;dr-0202
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Bobby Sands;droga;VI.2+;kr;;3;;;;;;;;;sk-0019;dr-0203
-Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;John Silver;droga;VI.4/4+;kr;;3;;;;;;;;;sk-0019;dr-0204
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Camel Franza;droga;V+;kr;10;3;;;;49.743947;21.782144;tak;;;sk-0020;dr-0205
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon;droga;VI.1;kr;14;5;;;;;;;;;sk-0020;dr-0206
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon Fest;droga;VI.2/2+;kr;12;3;;;;;;;;;sk-0020;dr-0207
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Nieruchome piaski;droga;VI.3;kr;12;4;;;;;;;;;sk-0020;dr-0208
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Myrmeleon;droga;VI.3+;kr;12;4;;;;;;;;;sk-0020;dr-0209
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Grządki dynamiczne;droga;VI.4+;kr;10;3;;;;;;;;;sk-0020;dr-0210
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Kompresjonał;droga;VI.5;kr;14;5;;;;;;;;;sk-0020;dr-0211
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Fetor;droga;VI+;kr;10;3;;;;49.743947;21.783538;tak;;;sk-0021;dr-0212
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Kapsula;droga;VI;kr;8;5;;;;;;;;;sk-0021;dr-0213
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Wszystko się wali;droga;VI+;kr;8;3;;;;;;;;;sk-0021;dr-0214
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Kryzys zapachowy;droga;VI.1+;kr;8;4;;;;;;;;;sk-0021;dr-0215
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Milestone;droga;VI.2;kr;8;4;;;;;;;;;sk-0021;dr-0216
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Smród po gaciach;droga;VI.3+;kr;8;3;;;;;;;;;sk-0021;dr-0217
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Tłuszczoskrzydły;droga;VI.1+;kr;14;5;;;;49.745035;21.782841;tak;;;sk-0022;dr-0218
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Balerion;droga;VI.2;kr;14;5;;;;;;;;;sk-0022;dr-0219
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Dzwonie na policję;droga;VI.4;kr;12;4;;;;;;;;;sk-0022;dr-0220
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Antropocen;droga;VI.4;kr;14;6;;;;;;;;;sk-0022;dr-0221
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Viserion;droga;VI.4;kr;14;5;;;;;;;;;sk-0022;dr-0222
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Lustro ludzkości;droga;VI.4+;kr;14;6;;;;;;;;;sk-0022;dr-0223
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Holiday in Cambodia;droga;VI.5;kr;14;5;;;;;;;;;sk-0022;dr-0224
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Dragonia;droga;VI+;kr;8;3;;;;49.744271;21.783161;tak;;;sk-0023;dr-0225
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Drogon;droga;VI.1;kr;8;3;;;;49.744271;21.783161;tak;;;sk-0023;dr-0226
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Asterix;droga;VI.1+;kr;10;4;;;;49.744271;21.783161;tak;;;sk-0023;dr-0227
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Kajko i Kokosz;droga;VI.1+;kr;10;4;;;;49.744271;21.783161;tak;;;sk-0023;dr-0228
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Obelix;droga;VI.2;kr;10;5;;;;49.744271;21.783161;tak;;;sk-0023;dr-0229
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Flip Flap;droga;VI.2;kr;10;4;;;;49.744271;21.783161;tak;;;sk-0023;dr-0230
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;1001 Drobiazgów;droga;VI.2+;kr;10;4;;;;49.744271;21.783161;tak;;;sk-0023;dr-0231
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Pump;droga;VI.3;kr;10;4;;;;49.744271;21.783161;tak;;;sk-0023;dr-0232
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;It’s a Kind of Magic;droga;VI.3+;kr;10;6;;;;49.744271;21.783161;tak;;;sk-0023;dr-0233
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Putu;droga;VI.2;kr;8;3;;;;49.744398;21.783827;tak;;;sk-0024;dr-0234
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Bawarka;droga;VI.2+;kr;8;3;;;;;;;;;sk-0024;dr-0235
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Nioko;droga;VI.3;kr;8;3;;;;;;;;;sk-0024;dr-0236
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Butelkowiec;droga;VI.3+;kr;8;3;;;;;;;;;sk-0024;dr-0237
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Rodowici Reptilianie;droga;VI.4/4+;kr;6;4;;;;49.744398;21.781855;tak;;;sk-0025;dr-0238
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Pola Niefilimów;droga;VI.4+;kr;6;4;;;;;;;;;sk-0025;dr-0239
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Cepelia;droga;VI+;kr;12;6;;;;49.744849;21.783538;tak;;;sk-0026;dr-0240
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Dziuplodokus;droga;VI.1;kr;12;6;;;;;;;;;sk-0026;dr-0241
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Skok z dywanu;droga;VI.1+;kr;12;6;;;;;;;;;sk-0026;dr-0242
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Mięso oswojone;droga;VI.1;kr;12;5;;;;49.741356;21.793262;;;;sk-0014;dr-0162
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Płetwal Błękitny;droga;VI.1/1+;kr;12;5;;;;49.741356;21.793262;;;;sk-0014;dr-0163
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Piętrowa Turnia;;Dzikie mięso;droga;VI.2+;kr;12;5;;;;49.741356;21.793262;;;;sk-0014;dr-0164
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Wolwąs;droga;V-;kr;14;7;;;;49.741360;21.793168;;;;sk-0015;dr-0165
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Paweł z Triasu;droga;V;kr;14;6;;;;49.741360;21.793168;;;;sk-0015;dr-0166
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Nieświęty Piotr;droga;V-;kr;14;5;;;;49.741360;21.793168;;;;sk-0015;dr-0167
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Bajka o naleśniku;droga;VI-;kr;14;6;;;;49.741360;21.793168;;;;sk-0015;dr-0168
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Człowiek Karton;droga;VI.1;kr;12;4;;;;49.741360;21.793168;;;;sk-0015;dr-0169
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Ktoś mi tam wlazł;droga;VI.1/1+;kr;14;5;;;;49.741360;21.793168;;;;sk-0015;dr-0170
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Losy Państwowe;droga;VI.1;kr;14;6;;;;49.741360;21.793168;;;;sk-0015;dr-0171
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Halama se tu wali rum;droga;VI.1+;kr;12;5;;;;49.741360;21.793168;;;;sk-0015;dr-0172
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Pan Chwytak;droga;VI.1+;kr;12;5;;;;49.741360;21.793168;;;;sk-0015;dr-0173
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Stukmistrz;droga;VI.2;kr;14;6;;;;49.741360;21.793168;;;;sk-0015;dr-0174
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Nie wpadaj w depresję;droga;VI.2+;kr;12;6;;;;49.741360;21.793168;;;;sk-0015;dr-0175
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Końcówka od konewki;droga;VI.3;kr;14;5;;;;49.741360;21.793168;;;;sk-0015;dr-0176
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Sprawiasz przykrość;droga;VI.3+;kr;12;5;;;;49.741360;21.793168;;;;sk-0015;dr-0177
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Znieczulica;droga;VI.3+;kr;13;5;;;;49.741360;21.793168;;;;sk-0015;dr-0178
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Żule Mi;droga;VI.3+;kr;14;6;;;;49.741360;21.793168;;;;sk-0015;dr-0179
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Konewka;droga;VI.3+;kr;14;5;;;;49.741360;21.793168;;;;sk-0015;dr-0180
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Sfinks;;Gabinet dentystyczny;droga;VI.5;kr;12;6;;;;49.741360;21.793168;;;;sk-0015;dr-0181
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Dominikana;droga;VI.2/2+;kr;10;4;;;;49.741459;21.793488;;;;sk-0016;dr-0182
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Zarządzanie bezwładnością;droga;VI.4/4+;kr;10;4;;;;49.741459;21.793488;;;;sk-0016;dr-0183
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana bez Bloku;;Dominacja;droga;VI.4+;kr;10;4;;;;49.741459;21.793488;;;;sk-0016;dr-0184
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Zacięcie bez bloku;droga;V-;kr;7;;;;;49.741437;21.793738;;;;sk-0017;dr-0185
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Szczypta tchu na mchu;droga;VI.1;kr;10;3;;;;49.741437;21.793738;;;;sk-0017;dr-0186
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Pozwolenie na korzenie;droga;VI.2;kr;10;5;;;;49.741437;21.793738;;;;sk-0017;dr-0187
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Bez pozwolenia;droga;VI.2+;kr;10;6;;;;49.741437;21.793738;;;;sk-0017;dr-0188
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Apsu;droga;VI.3;kr;10;5;;;;49.741437;21.793738;;;;sk-0017;dr-0189
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Tiamat;droga;VI.3/3+;kr;12;6;;;;49.741437;21.793738;;;;sk-0017;dr-0190
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Kampus uniwersytecki;droga;VI.3+;kr;10;4;;;;49.741437;21.793738;;;;sk-0017;dr-0191
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Ciążnica;droga;VI.4/4+;kr;10;5;;;;49.741437;21.793738;;;;sk-0017;dr-0192
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Gilgamech;droga;VI.4;kr;10;4;;;;49.741437;21.793738;;;;sk-0017;dr-0193
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ściana z Blokiem;;Enuma Elisz;droga;VI.4;kr;10;4;;;;49.741437;21.793738;;;;sk-0017;dr-0194
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Kostka cukru;droga;VI-;kr;6;2;;;;49.741567;21.793911;;;;sk-0018;dr-0195
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Dziurkacz;droga;VI.1;kr;6;2;;;;49.741567;21.793911;;;;sk-0018;dr-0196
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Kontuzja masy;droga;VI.2+;kr;6;2;;;;49.741567;21.793911;;;;sk-0018;dr-0197
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Despero;droga;VI.3;kr;6;3;;;;49.741567;21.793911;;;;sk-0018;dr-0198
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Ścianka przy Garażu;;Apokaliptyczna rzeź;droga;VI.4;kr;6;2;;;;49.741567;21.793911;;;;sk-0018;dr-0199
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zdechły lis;droga;IV-;kr;10;3;;;;49.741714;21.793601;;;;sk-0019;dr-0200
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zło cień;droga;VI;kr;;2;;;;49.741714;21.793601;;;;sk-0019;dr-0201
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Zło to;droga;VI.1+;kr;;3;;;;49.741714;21.793601;;;;sk-0019;dr-0202
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;Bobby Sands;droga;VI.2+;kr;;3;;;;49.741714;21.793601;;;;sk-0019;dr-0203
+Pogórze Dynowskie;Skałki Czarnorzeckie;Przełom Marcinka;Złota Skałka;;John Silver;droga;VI.4/4+;kr;;3;;;;49.741714;21.793601;;;;sk-0019;dr-0204
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Camel Franza;droga;V+;kr;10;3;;;;49.744342;21.782120;;;;sk-0020;dr-0205
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon;droga;VI.1;kr;14;5;;;;49.744342;21.782120;;;;sk-0020;dr-0206
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon Fest;droga;VI.2/2+;kr;12;3;;;;49.744342;21.782120;;;;sk-0020;dr-0207
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Nieruchome piaski;droga;VI.3;kr;12;4;;;;49.744342;21.782120;;;;sk-0020;dr-0208
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Myrmeleon;droga;VI.3+;kr;12;4;;;;49.744342;21.782120;;;;sk-0020;dr-0209
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Grządki dynamiczne;droga;VI.4+;kr;10;3;;;;49.744342;21.782120;;;;sk-0020;dr-0210
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Kompresjonał;droga;VI.5;kr;14;5;;;;49.744342;21.782120;;;;sk-0020;dr-0211
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Fetor;droga;VI+;kr;10;3;;;;49.744355;21.782109;tak;;;sk-0021;dr-0212
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Kapsula;droga;VI;kr;8;5;;;;49.744355;21.782109;tak;;;sk-0021;dr-0213
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Wszystko się wali;droga;VI+;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0021;dr-0214
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Kryzys zapachowy;droga;VI.1+;kr;8;4;;;;49.744355;21.782109;tak;;;sk-0021;dr-0215
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Milestone;droga;VI.2;kr;8;4;;;;49.744355;21.782109;tak;;;sk-0021;dr-0216
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Smród po gaciach;droga;VI.3+;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0021;dr-0217
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Tłuszczoskrzydły;droga;VI.1+;kr;14;5;;;;49.744355;21.782109;tak;;;sk-0022;dr-0218
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Balerion;droga;VI.2;kr;14;5;;;;49.744355;21.782109;tak;;;sk-0022;dr-0219
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Dzwonie na policję;droga;VI.4;kr;12;4;;;;49.744355;21.782109;tak;;;sk-0022;dr-0220
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Antropocen;droga;VI.4;kr;14;6;;;;49.744355;21.782109;tak;;;sk-0022;dr-0221
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Viserion;droga;VI.4;kr;14;5;;;;49.744355;21.782109;tak;;;sk-0022;dr-0222
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Lustro ludzkości;droga;VI.4+;kr;14;6;;;;49.744355;21.782109;tak;;;sk-0022;dr-0223
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocza Skała;;Holiday in Cambodia;droga;VI.5;kr;14;5;;;;49.744355;21.782109;tak;;;sk-0022;dr-0224
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Dragonia;droga;VI+;kr;8;3;;;;49.744323;21.782382;;;;sk-0023;dr-0225
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Drogon;droga;VI.1;kr;8;3;;;;49.744323;21.782382;;;;sk-0023;dr-0226
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Asterix;droga;VI.1+;kr;10;4;;;;49.744323;21.782382;;;;sk-0023;dr-0227
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Kajko i Kokosz;droga;VI.1+;kr;10;4;;;;49.744323;21.782382;;;;sk-0023;dr-0228
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Obelix;droga;VI.2;kr;10;5;;;;49.744323;21.782382;;;;sk-0023;dr-0229
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Flip Flap;droga;VI.2;kr;10;4;;;;49.744323;21.782382;;;;sk-0023;dr-0230
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;1001 Drobiazgów;droga;VI.2+;kr;10;4;;;;49.744323;21.782382;;;;sk-0023;dr-0231
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;Pump;droga;VI.3;kr;10;4;;;;49.744323;21.782382;;;;sk-0023;dr-0232
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smocze Jajo;;It’s a Kind of Magic;droga;VI.3+;kr;10;6;;;;49.744323;21.782382;;;;sk-0023;dr-0233
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Putu;droga;VI.2;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0024;dr-0234
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Bawarka;droga;VI.2+;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0024;dr-0235
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Nioko;droga;VI.3;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0024;dr-0236
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Butelkowiec;droga;VI.3+;kr;8;3;;;;49.744355;21.782109;tak;;;sk-0024;dr-0237
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Rodowici Reptilianie;droga;VI.4/4+;kr;6;4;;;;49.744390;21.781815;;;;sk-0025;dr-0238
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Pola Niefilimów;droga;VI.4+;kr;6;4;;;;49.744390;21.781815;;;;sk-0025;dr-0239
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Cepelia;droga;VI+;kr;12;6;;;;49.744355;21.782109;tak;;;sk-0026;dr-0240
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Dziuplodokus;droga;VI.1;kr;12;6;;;;49.744355;21.782109;tak;;;sk-0026;dr-0241
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Skok z dywanu;droga;VI.1+;kr;12;6;;;;49.744355;21.782109;tak;;;sk-0026;dr-0242
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Obelisk;;Plecak;droga;V-;kr;10;2;;;;49.740437;21.820829;;;;sk-0027;dr-0243
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Mniszek lekarski;droga;VI+;kr;10;3;;;;49.741124;21.822465;tak;;;sk-0028;dr-0244
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Wino mszalne;droga;VI.1+;kr;10;4;;;;;;;;;sk-0028;dr-0245
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Czarny rycerz;droga;VI.1+;kr;10;4;;;;;;;;;sk-0028;dr-0246
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;W imię ojca;droga;VI.2;kr;10;4;;;;;;;;;sk-0028;dr-0247
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Sekret mnicha;droga;VI.2+;kr;10;4;;;;;;;;;sk-0028;dr-0248
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Ciemna strona mocy;droga;VI.3;kr;10;5;;;;;;;;;sk-0028;dr-0249
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Cud dotyku;droga;VI.4;kr;10;4;;;;;;;;;sk-0028;dr-0250
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Zacierka z bromem;droga;VI.5;kr;10;5;;;;;;;;;sk-0028;dr-0251
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Mniszek lekarski;droga;VI+;kr;10;3;;;;49.740558;21.821150;;;;sk-0028;dr-0244
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Wino mszalne;droga;VI.1+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0245
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Czarny rycerz;droga;VI.1+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0246
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;W imię ojca;droga;VI.2;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0247
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Sekret mnicha;droga;VI.2+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0248
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Ciemna strona mocy;droga;VI.3;kr;10;5;;;;49.740558;21.821150;;;;sk-0028;dr-0249
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Cud dotyku;droga;VI.4;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0250
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Zacierka z bromem;droga;VI.5;kr;10;5;;;;49.740558;21.821150;;;;sk-0028;dr-0251
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Rynna beskidników;droga;II;kr;12;;;;;49.740718;21.821367;;;;sk-0029;dr-0252
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Skutek uboczny;droga;VI-;kr;12;7;;;;;;;;;sk-0029;dr-0253
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Żyłka słoneczna;droga;VI+;kr;12;6;;;;;;;;;sk-0029;dr-0254
@@ -520,51 +520,51 @@ Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr I;Vpravo od Paklenic
 Slanské vrchy;Drevenik;Raj;Vstupná veža;;Táborový oheň;;VI+;UIAA;;;;;;48.9882173;20.7747656;;;;sk-0045;dr-0519
 Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr II;Variant Sedempádovej;;VII-;UIAA;;;;;;48.9874693;20.7751116;;;;sk-0046;dr-0520
 Slanské vrchy;Drevenik;Raj;Malý Mních;;Nedeľné ráno;;VII+;UIAA;;;;;;48.9863727;20.7761174;;;;sk-0047;dr-0521
-Slanské vrchy;Drevenik;Raj;Amerika;;Wyoming;droga;V-;UIAA;13;5;;;;48.988106;20.775222;tak;;;sk-0048;dr-0522
-Slanské vrchy;Drevenik;Raj;Amerika;;Arizona;droga;V;UIAA;13;5;;;;;;;;;sk-0048;dr-0523
-Slanské vrchy;Drevenik;Raj;Amerika;;Nevada;droga;V;UIAA;13;6;;;;;;;;;sk-0048;dr-0524
-Slanské vrchy;Drevenik;Raj;Amerika;;Colorado;droga;V+;UIAA;14;9;;;;;;;;;sk-0048;dr-0525
-Slanské vrchy;Drevenik;Raj;Amerika;;Vľavo od Colorada;;VI-;UIAA;;;;;;;;;;;sk-0048;dr-0526
-Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Biely sex;;V;UIAA;8;3;;;;48.987469;20.774251;tak;;;sk-0049;dr-0527
-Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Vymytá;;VI-;UIAA;12;4;;;;48.9870081;20.7755300;tak;;;sk-0049;dr-0528
-Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Dvojitá;;VI;UIAA;12;5;;;;48.9870081;20.7755300;tak;;;sk-0049;dr-0529
-Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Ľavý hák;;VII+;UIAA;12;4;;;;48.9870081;20.7755300;tak;;;sk-0049;dr-0530
-Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Slivkov boulder;;VIII-;UIAA;;;;;;48.9870081;20.7755300;tak;;;sk-0049;dr-0531
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Sólová;droga;III+;UIAA;6;3;;;;48.986832;20.775222;tak;;;sk-0050;dr-0532
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Zimná;droga;IV;UIAA;6;2;;;;;;;;;sk-0050;dr-0533
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Malý komín;droga;V;UIAA;12;3;;;;;;;;;sk-0050;dr-0534
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny - Malá veža;;V+;UIAA;;;;;;;;;;;sk-0050;dr-0535
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Jesenná;droga;V+;UIAA;8;4;;;;;;;;;sk-0050;dr-0536
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Kratučká;droga;V+;UIAA;6;3;;;;;;;;;sk-0050;dr-0537
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Kríž;droga;V+;UIAA;12;;;;;;;;;;sk-0050;dr-0538
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Brucho;droga;VI;UIAA;6;3;;;;;;;;;sk-0050;dr-0539
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Druhý dych;droga;VI;UIAA;13;6;;;;;;;;;sk-0050;dr-0540
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny;droga;VI;UIAA;12;;;;;;;;;;sk-0050;dr-0541
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Letná;droga;VI;UIAA;8;4;;;;;;;;;sk-0050;dr-0542
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Zarezávačky;droga;VI;UIAA;13;5;;;;;;;;;sk-0050;dr-0543
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Zemeguľa;droga;VI;UIAA;6;4;;;;;;;;;sk-0050;dr-0544
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Zárez;;VI;UIAA;12;;;;;;;;;;sk-0050;dr-0545
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Glóbuska;droga;VI+;UIAA;13;;;;;;;;;;sk-0050;dr-0546
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Jarná;droga;VII-;UIAA;8;4;;;;;;;;;sk-0050;dr-0547
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny priamo;droga;VII;UIAA;13;4;;;;;;;;;sk-0050;dr-0548
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Malá veža;;VII;UIAA;14;4;;;;;;;;;sk-0050;dr-0549
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Memorial;droga;VII;UIAA;13;5;;;;;;;;;sk-0050;dr-0550
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Naskakovačka;droga;VII;UIAA;13;;;;;;;;;;sk-0050;dr-0551
-Slanské vrchy;Drevenik;Raj;Glóbuska;;Variant hodín;droga;VII;UIAA;12;4;;;;;;;;;sk-0050;dr-0552
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Zaujímavá špára;droga;V-;UIAA;8;4;;;;48.986685;20.776190;tak;;;sk-0051;dr-0553
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Kapurková;;V+;UIAA;8;;;;;48.986685;20.776190;tak;;;sk-0051;dr-0554
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Lavý pilier;;V+;UIAA;;;;;;48.986685;20.776190;tak;;;sk-0051;dr-0555
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Lážo plážo;droga;V+;UIAA;12;6;;;;48.986685;20.776190;tak;;;sk-0051;dr-0556
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Strecha z kúta;;V+;UIAA;15;6;;;;48.986685;20.776190;tak;;;sk-0051;dr-0557
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;V tieni stromu;droga;VI-;UIAA;8;4;;;;48.986685;20.776190;tak;;;sk-0051;dr-0558
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Drozdov previs;droga;VI;UIAA;12;5;;;;48.986685;20.776190;tak;;;sk-0051;dr-0559
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Grófka;droga;VI;UIAA;12;5;;;;48.986685;20.776190;tak;;;sk-0051;dr-0560
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Hodkovský pilier;droga;VII;UIAA;12;2;;;;48.986685;20.776190;tak;;;sk-0051;dr-0561
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Ľudia z hôr;droga;VII;UIAA;10;5;;;;48.986685;20.776190;tak;;;sk-0051;dr-0562
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Malá grófka;;VII+;UIAA;;;;;;48.986685;20.776190;tak;;;sk-0051;dr-0563
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Karaoke;droga;VIII;UIAA;8;3;;;;48.986685;20.776190;tak;;;sk-0051;dr-0564
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Mladá grófka (Proj.);droga;VIII?;UIAA;12;;;;;48.986685;20.776190;tak;;;sk-0051;dr-0565
-Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Dlhé lakte;droga;VIII+;UIAA;8;3;;;;48.986685;20.776190;tak;;;sk-0051;dr-0566
+Slanské vrchy;Drevenik;Raj;Amerika;;Wyoming;droga;V-;UIAA;13;5;;;;48.988300;20.775184;;;;sk-0048;dr-0522
+Slanské vrchy;Drevenik;Raj;Amerika;;Arizona;droga;V;UIAA;13;5;;;;48.988300;20.775184;;;;sk-0048;dr-0523
+Slanské vrchy;Drevenik;Raj;Amerika;;Nevada;droga;V;UIAA;13;6;;;;48.988300;20.775184;;;;sk-0048;dr-0524
+Slanské vrchy;Drevenik;Raj;Amerika;;Colorado;droga;V+;UIAA;14;9;;;;48.988300;20.775184;;;;sk-0048;dr-0525
+Slanské vrchy;Drevenik;Raj;Amerika;;Vľavo od Colorada;;VI-;UIAA;;;;;;48.988300;20.775184;;;;sk-0048;dr-0526
+Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Biely sex;;V;UIAA;8;3;;;;48.987172;20.775563;tak;;;sk-0049;dr-0527
+Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Vymytá;;VI-;UIAA;12;4;;;;48.987172;20.775563;tak;;;sk-0049;dr-0528
+Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Dvojitá;;VI;UIAA;12;5;;;;48.987172;20.775563;tak;;;sk-0049;dr-0529
+Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Ľavý hák;;VII+;UIAA;12;4;;;;48.987172;20.775563;tak;;;sk-0049;dr-0530
+Slanské vrchy;Drevenik;Raj;Dvojitá veža;;Slivkov boulder;;VIII-;UIAA;;;;;;48.987172;20.775563;tak;;;sk-0049;dr-0531
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Sólová;droga;III+;UIAA;6;3;;;;48.986258;20.776523;;;;sk-0050;dr-0532
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Zimná;droga;IV;UIAA;6;2;;;;48.986258;20.776523;;;;sk-0050;dr-0533
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Malý komín;droga;V;UIAA;12;3;;;;48.986258;20.776523;;;;sk-0050;dr-0534
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny - Malá veža;;V+;UIAA;;;;;;48.986258;20.776523;;;;sk-0050;dr-0535
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Jesenná;droga;V+;UIAA;8;4;;;;48.986258;20.776523;;;;sk-0050;dr-0536
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Kratučká;droga;V+;UIAA;6;3;;;;48.986258;20.776523;;;;sk-0050;dr-0537
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Kríž;droga;V+;UIAA;12;;;;;48.986258;20.776523;;;;sk-0050;dr-0538
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Brucho;droga;VI;UIAA;6;3;;;;48.986258;20.776523;;;;sk-0050;dr-0539
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Druhý dych;droga;VI;UIAA;13;6;;;;48.986258;20.776523;;;;sk-0050;dr-0540
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny;droga;VI;UIAA;12;;;;;48.986258;20.776523;;;;sk-0050;dr-0541
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Letná;droga;VI;UIAA;8;4;;;;48.986258;20.776523;;;;sk-0050;dr-0542
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Zarezávačky;droga;VI;UIAA;13;5;;;;48.986258;20.776523;;;;sk-0050;dr-0543
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Zemeguľa;droga;VI;UIAA;6;4;;;;48.986258;20.776523;;;;sk-0050;dr-0544
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Zárez;;VI;UIAA;12;;;;;48.986258;20.776523;;;;sk-0050;dr-0545
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Glóbuska;droga;VI+;UIAA;13;;;;;48.986258;20.776523;;;;sk-0050;dr-0546
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Jarná;droga;VII-;UIAA;8;4;;;;48.986258;20.776523;;;;sk-0050;dr-0547
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Hodiny priamo;droga;VII;UIAA;13;4;;;;48.986258;20.776523;;;;sk-0050;dr-0548
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Malá veža;;VII;UIAA;14;4;;;;48.986258;20.776523;;;;sk-0050;dr-0549
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Memorial;droga;VII;UIAA;13;5;;;;48.986258;20.776523;;;;sk-0050;dr-0550
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Naskakovačka;droga;VII;UIAA;13;;;;;48.986258;20.776523;;;;sk-0050;dr-0551
+Slanské vrchy;Drevenik;Raj;Glóbuska;;Variant hodín;droga;VII;UIAA;12;4;;;;48.986258;20.776523;;;;sk-0050;dr-0552
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Zaujímavá špára;droga;V-;UIAA;8;4;;;;48.986719;20.776173;;;;sk-0051;dr-0553
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Kapurková;;V+;UIAA;8;;;;;48.986719;20.776173;;;;sk-0051;dr-0554
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Lavý pilier;;V+;UIAA;;;;;;48.986719;20.776173;;;;sk-0051;dr-0555
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Lážo plážo;droga;V+;UIAA;12;6;;;;48.986719;20.776173;;;;sk-0051;dr-0556
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Strecha z kúta;;V+;UIAA;15;6;;;;48.986719;20.776173;;;;sk-0051;dr-0557
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;V tieni stromu;droga;VI-;UIAA;8;4;;;;48.986719;20.776173;;;;sk-0051;dr-0558
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Drozdov previs;droga;VI;UIAA;12;5;;;;48.986719;20.776173;;;;sk-0051;dr-0559
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Grófka;droga;VI;UIAA;12;5;;;;48.986719;20.776173;;;;sk-0051;dr-0560
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Hodkovský pilier;droga;VII;UIAA;12;2;;;;48.986719;20.776173;;;;sk-0051;dr-0561
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Ľudia z hôr;droga;VII;UIAA;10;5;;;;48.986719;20.776173;;;;sk-0051;dr-0562
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Malá grófka;;VII+;UIAA;;;;;;48.986719;20.776173;;;;sk-0051;dr-0563
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Karaoke;droga;VIII;UIAA;8;3;;;;48.986719;20.776173;;;;sk-0051;dr-0564
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Mladá grófka (Proj.);droga;VIII?;UIAA;12;;;;;48.986719;20.776173;;;;sk-0051;dr-0565
+Slanské vrchy;Drevenik;Raj;Hodkovské veže;;Dlhé lakte;droga;VIII+;UIAA;8;3;;;;48.986719;20.776173;;;;sk-0051;dr-0566
 Slanské vrchy;Drevenik;Raj;Malá bariéra;;Júnová;droga;V;UIAA;6;3;;;;48.987706;20.774992;;;;sk-0052;dr-0567
 Slanské vrchy;Drevenik;Raj;Malá bariéra;;Májová;droga;V;UIAA;6;3;;;;48.9877060;20.7749923;;;;sk-0052;dr-0568
 Slanské vrchy;Drevenik;Raj;Malá bariéra;;Pizza junky;droga;V;UIAA;6;3;;;;48.9877060;20.7749923;;;;sk-0052;dr-0569
@@ -631,19 +631,19 @@ Slanské vrchy;Drevenik;Raj;Marta;Zadná Marta;Jarova;droga;VII-;UIAA;13;4;;;;48
 Slanské vrchy;Drevenik;Raj;Marta;Zadná Marta;Polačekovi na pamiatku;droga;VII-/VII;UIAA;13;5;;;;48.9878938;20.7751446;;;;sk-0053;dr-0630
 Slanské vrchy;Drevenik;Raj;Marta;Zadná Marta;Petrenčákova;droga;VII;UIAA;13;4;;;;48.9878938;20.7751446;;;;sk-0053;dr-0631
 Slanské vrchy;Drevenik;Raj;Marta;Zadná Marta;Poláčkov variant;droga;VII+;UIAA;13;5;;;;48.9878938;20.7751446;;;;sk-0053;dr-0632
-Slanské vrchy;Drevenik;Raj;Maryškina veža;;Maruškina veža;droga;VI;UIAA;22;6;;;;;;;;;sk-0054;dr-0633
-Slanské vrchy;Drevenik;Raj;Maryškina veža;;Disko;droga;VI+;UIAA;22;7;;;;;;;;;sk-0054;dr-0634
-Slanské vrchy;Drevenik;Raj;Maryškina veža;;Dvanástka;droga;VI+;UIAA;16;5;;;;;;;;;sk-0054;dr-0635
-Slanské vrchy;Drevenik;Raj;Maryškina veža;;Ninjove skoky;droga;VII+/VIII-;UIAA;16;5;;;;;;;;;sk-0054;dr-0636
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Monte Kuko;droga;V+;UIAA;12;3;;;;48.986660;20.775795;tak;;;sk-0055;dr-0637
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Svätá Terezka;;V+;UIAA;;;;;;48.986660;20.775795;tak;;;sk-0055;dr-0638
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Námesačná;droga;VI;UIAA;6;3;;;;48.986660;20.775795;tak;;;sk-0055;dr-0639
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Tarzan;droga;VI;UIAA;7;4;;;;48.986660;20.775795;tak;;;sk-0055;dr-0640
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Ľubove šibalstvá;;VI;UIAA;;;;;;48.986660;20.775795;tak;;;sk-0055;dr-0641
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Mesačná;;VI+;UIAA;10;4;;;;48.986660;20.775795;tak;;;sk-0055;dr-0642
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Feringo;droga;VII;UIAA;6;3;;;;48.986660;20.775795;tak;;;sk-0055;dr-0643
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Kikidov výmysel;droga;VII;UIAA;12;;;;;48.986660;20.775795;tak;;;sk-0055;dr-0644
-Slanské vrchy;Drevenik;Raj;Mesačné veže;;Spoločné áno;droga;VIII+;UIAA;12;5;;;;48.986660;20.775795;tak;;;sk-0055;dr-0645
+Slanské vrchy;Drevenik;Raj;Maryškina veža;;Maruškina veža;droga;VI;UIAA;22;6;;;;48.987705;20.775052;;;;sk-0054;dr-0633
+Slanské vrchy;Drevenik;Raj;Maryškina veža;;Disko;droga;VI+;UIAA;22;7;;;;48.987705;20.775052;;;;sk-0054;dr-0634
+Slanské vrchy;Drevenik;Raj;Maryškina veža;;Dvanástka;droga;VI+;UIAA;16;5;;;;48.987705;20.775052;;;;sk-0054;dr-0635
+Slanské vrchy;Drevenik;Raj;Maryškina veža;;Ninjove skoky;droga;VII+/VIII-;UIAA;16;5;;;;48.987705;20.775052;;;;sk-0054;dr-0636
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Monte Kuko;droga;V+;UIAA;12;3;;;;48.986975;20.775620;;;;sk-0055;dr-0637
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Svätá Terezka;;V+;UIAA;;;;;;48.986975;20.775620;;;;sk-0055;dr-0638
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Námesačná;droga;VI;UIAA;6;3;;;;48.986975;20.775620;;;;sk-0055;dr-0639
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Tarzan;droga;VI;UIAA;7;4;;;;48.986975;20.775620;;;;sk-0055;dr-0640
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Ľubove šibalstvá;;VI;UIAA;;;;;;48.986975;20.775620;;;;sk-0055;dr-0641
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Mesačná;;VI+;UIAA;10;4;;;;48.986975;20.775620;;;;sk-0055;dr-0642
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Feringo;droga;VII;UIAA;6;3;;;;48.986975;20.775620;;;;sk-0055;dr-0643
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Kikidov výmysel;droga;VII;UIAA;12;;;;;48.986975;20.775620;;;;sk-0055;dr-0644
+Slanské vrchy;Drevenik;Raj;Mesačné veže;;Spoločné áno;droga;VIII+;UIAA;12;5;;;;48.986975;20.775620;;;;sk-0055;dr-0645
 Slanské vrchy;Drevenik;Raj;Mních;;Levočská - Veľký Mních;;V+;UIAA;;;;;;48.9863516;20.7760289;;;;sk-0056;dr-0646
 Slanské vrchy;Drevenik;Raj;Mních;;Tretí Kráľ;;VI;UIAA;;;;;;48.9863516;20.7760289;;;;sk-0056;dr-0647
 Slanské vrchy;Drevenik;Raj;Mních;Veľký Mních;Zostupovka;;III;UIAA;10;;;;;48.986352;20.776029;;;;sk-0056;dr-0648
@@ -674,12 +674,12 @@ Slanské vrchy;Drevenik;Raj;Mních;Veľký a malý Mních;Pustovník;droga;VI+;U
 Slanské vrchy;Drevenik;Raj;Mních;Veľký a malý Mních;Expedičná;droga;VII-;UIAA;14;5;;;;48.9863516;20.7760289;;;;sk-0056;dr-0673
 Slanské vrchy;Drevenik;Raj;Mních;Veľký a malý Mních;Regrútska;droga;VII-;UIAA;14;5;;;;48.9863516;20.7760289;;;;sk-0056;dr-0674
 Slanské vrchy;Drevenik;Raj;Mních;Veľký a malý Mních;Neveriaci Tomáš;droga;VII+;UIAA;16;5;;;;48.9863516;20.7760289;;;;sk-0056;dr-0675
-Slanské vrchy;Drevenik;Raj;Planina;;Šumná škárka;;VI;UIAA;8;2;;;;48.987469;20.776193;tak;;;sk-0057;dr-0676
-Slanské vrchy;Drevenik;Raj;Planina;;Šumná džurka;;VI+;UIAA;8;2;;;;;;;;;sk-0057;dr-0677
-Slanské vrchy;Drevenik;Raj;Planina;;Bikini;droga;VII;UIAA;6;4;;;;;;;;;sk-0057;dr-0678
-Slanské vrchy;Drevenik;Raj;Planina;;No problem;droga;VII;UIAA;6;5;;;;;;;;;sk-0057;dr-0679
-Slanské vrchy;Drevenik;Raj;Planina;;Rebel;droga;VII+;UIAA;6;4;;;;;;;;;sk-0057;dr-0680
-Slanské vrchy;Drevenik;Raj;Planina;;T-shirt;droga;VIII+;UIAA;6;4;;;;;;;;;sk-0057;dr-0681
+Slanské vrchy;Drevenik;Raj;Planina;;Šumná škárka;;VI;UIAA;8;2;;;;48.987109;20.775818;;;;sk-0057;dr-0676
+Slanské vrchy;Drevenik;Raj;Planina;;Šumná džurka;;VI+;UIAA;8;2;;;;48.987109;20.775818;;;;sk-0057;dr-0677
+Slanské vrchy;Drevenik;Raj;Planina;;Bikini;droga;VII;UIAA;6;4;;;;48.987109;20.775818;;;;sk-0057;dr-0678
+Slanské vrchy;Drevenik;Raj;Planina;;No problem;droga;VII;UIAA;6;5;;;;48.987109;20.775818;;;;sk-0057;dr-0679
+Slanské vrchy;Drevenik;Raj;Planina;;Rebel;droga;VII+;UIAA;6;4;;;;48.987109;20.775818;;;;sk-0057;dr-0680
+Slanské vrchy;Drevenik;Raj;Planina;;T-shirt;droga;VIII+;UIAA;6;4;;;;48.987109;20.775818;;;;sk-0057;dr-0681
 Slanské vrchy;Drevenik;Raj;Táborka;;Vľavo od Taborky;;IV;UIAA;12;1;;;;48.9883753;20.7745637;;;;sk-0058;dr-0682
 Slanské vrchy;Drevenik;Raj;Táborka;;Krátka;droga;IV+;UIAA;14;5;;;;48.988375;20.774564;;;;sk-0058;dr-0683
 Slanské vrchy;Drevenik;Raj;Táborka;;Pravá Táborka;droga;IV+;UIAA;14;5;;;;48.9883753;20.7745637;;;;sk-0058;dr-0684
@@ -713,15 +713,15 @@ Slanské vrchy;Drevenik;Raj;Vstupná veža;;Stary vstup;;V;UIAA;15;;;;;48.988217
 Slanské vrchy;Drevenik;Raj;Vstupná veža;;Staré časy;droga;V;UIAA;12;5;;;;48.9882173;20.7747656;;;;sk-0045;dr-0712
 Slanské vrchy;Drevenik;Raj;Vstupná veža;;Vstupná cesta;droga;V;UIAA;12;5;;;;48.9882173;20.7747656;;;;sk-0045;dr-0713
 Slanské vrchy;Drevenik;Raj;Vstupná veža;;Taborovy kamen;;V+;UIAA;12;;;;;48.9882173;20.7747656;;;;sk-0045;dr-0714
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Gabriel;droga;V;UIAA;10;3;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0715
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Joffrey;;V;UIAA;9;3;;;;48.98792;20.774535;tak;;;sk-0060;dr-0716
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Lucifer;droga;V;UIAA;12;5;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0717
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;666;;V+;UIAA;;;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0718
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Angelika;droga;V+;UIAA;14;4;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0719
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Satan;;V+;UIAA;;;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0720
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Markíza;droga;VI-;UIAA;13;5;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0721
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Cesta anjelov;droga;VI;UIAA;12;5;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0722
-Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Sv. Peter;;VI;UIAA;;;;;;48.9857689;20.7761469;tak;;;sk-0060;dr-0723
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Gabriel;droga;V;UIAA;10;3;;;;48.985780;20.776134;;;;sk-0060;dr-0715
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Joffrey;;V;UIAA;9;3;;;;48.985780;20.776134;;;;sk-0060;dr-0716
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Lucifer;droga;V;UIAA;12;5;;;;48.985780;20.776134;;;;sk-0060;dr-0717
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;666;;V+;UIAA;;;;;;48.985780;20.776134;;;;sk-0060;dr-0718
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Angelika;droga;V+;UIAA;14;4;;;;48.985780;20.776134;;;;sk-0060;dr-0719
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Satan;;V+;UIAA;;;;;;48.985780;20.776134;;;;sk-0060;dr-0720
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Markíza;droga;VI-;UIAA;13;5;;;;48.985780;20.776134;;;;sk-0060;dr-0721
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Cesta anjelov;droga;VI;UIAA;12;5;;;;48.985780;20.776134;;;;sk-0060;dr-0722
+Slanské vrchy;Drevenik;Raj;Vyhliadková veža;;Sv. Peter;;VI;UIAA;;;;;;48.985780;20.776134;;;;sk-0060;dr-0723
 Slanské vrchy;Drevenik;Raj;Východný múr;;Marčin kút;;IV;UIAA;20;;;;;48.987469;20.775112;;;;sk-0046;dr-0724
 Slanské vrchy;Drevenik;Raj;Východný múr;;Tradičná;;IV;UIAA;10;;;;;48.9874693;20.7751116;;;;sk-0046;dr-0725
 Slanské vrchy;Drevenik;Raj;Východný múr;;Jarná pieseň;;IV+;UIAA;10;3;;;;48.9874693;20.7751116;;;;sk-0046;dr-0726
@@ -749,8 +749,8 @@ Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr II;Robinova;droga;V+
 Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr II;Technická;droga;VI;UIAA;12;5;;;;48.9874693;20.7751116;;;;sk-0046;dr-0748
 Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr II;Sedempádová;droga;VII-;UIAA;12;7;;;;48.9874693;20.7751116;;;;sk-0046;dr-0749
 Slanské vrchy;Drevenik;Raj;Východný múr;Východný múr II;Sedempádová direkt;droga;VII;UIAA;12;7;;;;48.9874693;20.7751116;;;;sk-0046;dr-0750
-Slanské vrchy;Drevenik;Raj;Zabudnutá veža;;Starý zárez;;V+;UIAA;;;;;;48.987018;20.774535;tak;;;sk-0061;dr-0751
-Slanské vrchy;Drevenik;Raj;Zabudnutá veža;;Ferdo;;VI;UIAA;15;;;;;;;;;;sk-0061;dr-0752
+Slanské vrchy;Drevenik;Raj;Zabudnutá veža;;Starý zárez;;V+;UIAA;;;;;;48.987544;20.775135;;;;sk-0061;dr-0751
+Slanské vrchy;Drevenik;Raj;Zabudnutá veža;;Ferdo;;VI;UIAA;15;;;;;48.987544;20.775135;;;;sk-0061;dr-0752
 Slanské vrchy;Drevenik;Raj;Čertova veža;;Hovadzina;droga;IV;UIAA;14;;;;;48.9858393;20.7762730;;;;sk-0062;dr-0753
 Slanské vrchy;Drevenik;Raj;Čertova veža;;Jarná pieseň;droga;V;UIAA;14;5;;;;48.9858393;20.7762730;;;;sk-0062;dr-0754
 Slanské vrchy;Drevenik;Raj;Čertova veža;;Kokocina;;V;UIAA;;;;;;48.9858393;20.7762730;;;;sk-0062;dr-0755
@@ -763,97 +763,97 @@ Slanské vrchy;Drevenik;Raj;Čertova veža;;Čertova pieseň;;VI;UIAA;12;5;;;;48
 Slanské vrchy;Drevenik;Raj;Čertova veža;;I love you;droga;VIII-;UIAA;11;4;;;;48.9858393;20.7762730;;;;sk-0062;dr-0762
 Slanské vrchy;Drevenik;Raj;Čertova veža;;Expanzia;droga;VIII;UIAA;12;4;;;;48.9858393;20.7762730;;;;sk-0062;dr-0763
 Slanské vrchy;Drevenik;Raj;Červená veža;;Severanka;;VI+;UIAA;9;3;;;;48.988304;20.775222;;;;sk-0063;dr-0764
-Slanské vrchy;Drevenik;Peklo;Roklina;;Narovnanie vhĺbenia;;VI;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0765
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Narovnanie Bushida;;VIII+/IX-;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0766
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Zárez;;IV+;UIAA;12;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0767
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Aligátor;;V;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0768
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Malý komín;;V;UIAA;10;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0769
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Zlomená polica;;V;UIAA;10;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0770
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Enzova hrana;;V+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0771
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Staré časy;;VI-;UIAA;10;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0772
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Kus-kus;;VI;UIAA;13;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0773
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Muťova puklina;;VI+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0774
-Slanské vrchy;Drevenik;Peklo;Aligátor;;Čo-čo;;VI+;UIAA;10;3;;;;48.9837350;20.7711473;tak;;;sk-0066;dr-0775
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Tieňovka;;VI;UIAA;12;4;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0776
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Ementál;;VI+;UIAA;12;4;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0777
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Ľavý Tomko;;VII+;UIAA;12;4;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0778
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Compel;;VIII-;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0779
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Pozor schod;;VIII-;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0780
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Pravý Tomko;;VIII-;UIAA;12;4;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0781
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Kaskáda;;VIII+;UIAA;16;5;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0782
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Kontraverzia;;VIII+/IX-;UIAA;15;6;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0783
-Slanské vrchy;Drevenik;Peklo;Kaňon;;Sveťova;;VIII+;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0067;dr-0784
-Slanské vrchy;Drevenik;Peklo;Roklina;;Vhĺbenie;;V;UIAA;25;8;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0785
-Slanské vrchy;Drevenik;Peklo;Roklina;;Dovidenia v pekle;;VI+;UIAA;25;7;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0786
-Slanské vrchy;Drevenik;Peklo;Roklina;;Levočská;;VII-;UIAA;28;10;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0787
-Slanské vrchy;Drevenik;Peklo;Roklina;;Amerika;;VII;UIAA;20;5;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0788
-Slanské vrchy;Drevenik;Peklo;Roklina;;Tlačenica;;VII;UIAA;28;13;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0789
-Slanské vrchy;Drevenik;Peklo;Roklina;;Pravá skobovačka;;VII+;UIAA;20;6;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0790
-Slanské vrchy;Drevenik;Peklo;Roklina;;Stará skobovačka;;VII+/VIII-;UIAA;22;8;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0791
-Slanské vrchy;Drevenik;Peklo;Roklina;;Kostrč;;VIII-;UIAA;16;5;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0792
-Slanské vrchy;Drevenik;Peklo;Roklina;;Odpočívaj v pokoji;;VIII-/VIII;UIAA;20;6;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0793
-Slanské vrchy;Drevenik;Peklo;Roklina;;Sliepkovi na pamiatku;;VIII-;UIAA;24;7;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0794
-Slanské vrchy;Drevenik;Peklo;Roklina;;Kuchárska kniha;;VIII;UIAA;22;8;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0795
-Slanské vrchy;Drevenik;Peklo;Roklina;;Mix;;VIII;UIAA;25;10;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0796
-Slanské vrchy;Drevenik;Peklo;Roklina;;Pukyho hrana;;VIII;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0797
-Slanské vrchy;Drevenik;Peklo;Roklina;;Stará skobovačka variant;;VIII;UIAA;22;8;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0798
-Slanské vrchy;Drevenik;Peklo;Roklina;;Tepša;;VIII;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0799
-Slanské vrchy;Drevenik;Peklo;Roklina;;Cap;;VIII+;UIAA;22;6;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0800
-Slanské vrchy;Drevenik;Peklo;Roklina;;Návrat domov;;VIII+;UIAA;20;6;;;;48.9837350;20.7711473;tak;;;sk-0064;dr-0801
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Komín;;V+;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0802
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;50-tka;;VI;UIAA;18;6;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0803
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Pre Janku;;VI;UIAA;14;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0804
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Rohová cesta;;VI;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0805
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Posledný sex;;VI+;UIAA;;7;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0806
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Soňa;;VI+;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0807
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Bushido;;VII+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0808
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Európa;;VII+;UIAA;;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0809
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Travertínové bjú;;VII+;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0810
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Vitajte v pekle;;VII+;UIAA;12;4;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0811
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Big Ben;;VIII-;UIAA;18;7;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0812
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Modrá knižka;;VIII-/VIII;UIAA;20;;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0813
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Všetko alebo nič;;VIII-;UIAA;22;9;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0814
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Dabl;;VIII;UIAA;20;5;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0815
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Kamufláž;;VIII;UIAA;20;8;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0816
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Prešovské Requiem;;VIII;UIAA;16;8;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0817
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Rambo;;VIII/VIII+;UIAA;19;8;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0818
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Tomečkova;;VIII;UIAA;17;6;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0819
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Vybitá;;VIII+/IX-;UIAA;15;7;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0820
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Balet hviezd;;IX-;UIAA;20;7;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0821
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Bonjour France;;IX-/IX;UIAA;17;5;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0822
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Naviažte sa prosím;;IX-/IX;UIAA;;4;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0823
-Slanské vrchy;Drevenik;Peklo;Západný múr I;;Svitanie;;IX-;UIAA;27;11;;;;48.9837350;20.7711473;tak;;;sk-0065;dr-0824
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Spišský párok;;V;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0825
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Západná špára;;V;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0826
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Lámavý kút;;V+;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0827
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Vlašanka;;VI;UIAA;16;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0828
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Šamova;;VI;UIAA;17;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0829
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Širočina;;VI;UIAA;17;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0830
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Highway to hell;;VI+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0831
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pekelný raj;;VI+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0832
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pepek;;VI+;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0833
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Tobogan;;VI+;UIAA;17;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0834
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pekelná dovolenka;;VII-;UIAA;17;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0835
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stradavia;;VII-;UIAA;17;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0836
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stagnácia;;VII/VII+;UIAA;14;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0837
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Mzda strachu;;VII+;UIAA;25;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0838
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Podlaha;;VII+;UIAA;16;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0839
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Večný dážď;;VII+;UIAA;25;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0840
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Popradská;;VIII-;UIAA;25;8;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0841
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Trip;;VIII-;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0842
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Čím ďalej, tým lepšie;;VIII-;UIAA;23;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0843
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Duniaci hrom;;VIII;UIAA;23;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0844
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Gule;;VIII;UIAA;23;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0845
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Hifi;;VIII;UIAA;18;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0846
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Oheň v oblakoch;;VIII;UIAA;15;5;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0847
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Hazardná hra;;VIII+/IX-;UIAA;23;8;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0848
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Indián;;VIII+/IX-;UIAA;24;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0849
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;JTPDFM memory;;VIII+;UIAA;22;6;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0850
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Kovanie reťaze;;VIII+;UIAA;15;4;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0851
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Prešovský smer;;VIII+;UIAA;25;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0852
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Spoločná Láska;;VIII+;UIAA;23;9;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0853
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stratený v smeti;;VIII+;UIAA;23;8;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0854
-Slanské vrchy;Drevenik;Peklo;Západný múr II;;Zajtra to dám;;VIII+;UIAA;23;8;;;;48.9837350;20.7711473;tak;;;sk-0068;dr-0855
+Slanské vrchy;Drevenik;Peklo;Roklina;;Narovnanie vhĺbenia;;VI;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0064;dr-0765
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Narovnanie Bushida;;VIII+/IX-;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0766
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Zárez;;IV+;UIAA;12;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0767
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Aligátor;;V;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0066;dr-0768
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Malý komín;;V;UIAA;10;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0769
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Zlomená polica;;V;UIAA;10;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0770
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Enzova hrana;;V+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0066;dr-0771
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Staré časy;;VI-;UIAA;10;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0772
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Kus-kus;;VI;UIAA;13;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0773
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Muťova puklina;;VI+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0066;dr-0774
+Slanské vrchy;Drevenik;Peklo;Aligátor;;Čo-čo;;VI+;UIAA;10;3;;;;48.983735;20.771147;tak;;;sk-0066;dr-0775
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Tieňovka;;VI;UIAA;12;4;;;;48.983735;20.771147;tak;;;sk-0067;dr-0776
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Ementál;;VI+;UIAA;12;4;;;;48.983735;20.771147;tak;;;sk-0067;dr-0777
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Ľavý Tomko;;VII+;UIAA;12;4;;;;48.983735;20.771147;tak;;;sk-0067;dr-0778
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Compel;;VIII-;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0067;dr-0779
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Pozor schod;;VIII-;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0067;dr-0780
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Pravý Tomko;;VIII-;UIAA;12;4;;;;48.983735;20.771147;tak;;;sk-0067;dr-0781
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Kaskáda;;VIII+;UIAA;16;5;;;;48.983735;20.771147;tak;;;sk-0067;dr-0782
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Kontraverzia;;VIII+/IX-;UIAA;15;6;;;;48.983735;20.771147;tak;;;sk-0067;dr-0783
+Slanské vrchy;Drevenik;Peklo;Kaňon;;Sveťova;;VIII+;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0067;dr-0784
+Slanské vrchy;Drevenik;Peklo;Roklina;;Vhĺbenie;;V;UIAA;25;8;;;;48.983735;20.771147;tak;;;sk-0064;dr-0785
+Slanské vrchy;Drevenik;Peklo;Roklina;;Dovidenia v pekle;;VI+;UIAA;25;7;;;;48.983735;20.771147;tak;;;sk-0064;dr-0786
+Slanské vrchy;Drevenik;Peklo;Roklina;;Levočská;;VII-;UIAA;28;10;;;;48.983735;20.771147;tak;;;sk-0064;dr-0787
+Slanské vrchy;Drevenik;Peklo;Roklina;;Amerika;;VII;UIAA;20;5;;;;48.983735;20.771147;tak;;;sk-0064;dr-0788
+Slanské vrchy;Drevenik;Peklo;Roklina;;Tlačenica;;VII;UIAA;28;13;;;;48.983735;20.771147;tak;;;sk-0064;dr-0789
+Slanské vrchy;Drevenik;Peklo;Roklina;;Pravá skobovačka;;VII+;UIAA;20;6;;;;48.983735;20.771147;tak;;;sk-0064;dr-0790
+Slanské vrchy;Drevenik;Peklo;Roklina;;Stará skobovačka;;VII+/VIII-;UIAA;22;8;;;;48.983735;20.771147;tak;;;sk-0064;dr-0791
+Slanské vrchy;Drevenik;Peklo;Roklina;;Kostrč;;VIII-;UIAA;16;5;;;;48.983735;20.771147;tak;;;sk-0064;dr-0792
+Slanské vrchy;Drevenik;Peklo;Roklina;;Odpočívaj v pokoji;;VIII-/VIII;UIAA;20;6;;;;48.983735;20.771147;tak;;;sk-0064;dr-0793
+Slanské vrchy;Drevenik;Peklo;Roklina;;Sliepkovi na pamiatku;;VIII-;UIAA;24;7;;;;48.983735;20.771147;tak;;;sk-0064;dr-0794
+Slanské vrchy;Drevenik;Peklo;Roklina;;Kuchárska kniha;;VIII;UIAA;22;8;;;;48.983735;20.771147;tak;;;sk-0064;dr-0795
+Slanské vrchy;Drevenik;Peklo;Roklina;;Mix;;VIII;UIAA;25;10;;;;48.983735;20.771147;tak;;;sk-0064;dr-0796
+Slanské vrchy;Drevenik;Peklo;Roklina;;Pukyho hrana;;VIII;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0064;dr-0797
+Slanské vrchy;Drevenik;Peklo;Roklina;;Stará skobovačka variant;;VIII;UIAA;22;8;;;;48.983735;20.771147;tak;;;sk-0064;dr-0798
+Slanské vrchy;Drevenik;Peklo;Roklina;;Tepša;;VIII;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0064;dr-0799
+Slanské vrchy;Drevenik;Peklo;Roklina;;Cap;;VIII+;UIAA;22;6;;;;48.983735;20.771147;tak;;;sk-0064;dr-0800
+Slanské vrchy;Drevenik;Peklo;Roklina;;Návrat domov;;VIII+;UIAA;20;6;;;;48.983735;20.771147;tak;;;sk-0064;dr-0801
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Komín;;V+;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0802
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;50-tka;;VI;UIAA;18;6;;;;48.983735;20.771147;tak;;;sk-0065;dr-0803
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Pre Janku;;VI;UIAA;14;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0804
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Rohová cesta;;VI;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0805
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Posledný sex;;VI+;UIAA;;7;;;;48.983735;20.771147;tak;;;sk-0065;dr-0806
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Soňa;;VI+;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0807
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Bushido;;VII+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0065;dr-0808
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Európa;;VII+;UIAA;;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0809
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Travertínové bjú;;VII+;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0065;dr-0810
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Vitajte v pekle;;VII+;UIAA;12;4;;;;48.983735;20.771147;tak;;;sk-0065;dr-0811
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Big Ben;;VIII-;UIAA;18;7;;;;48.983735;20.771147;tak;;;sk-0065;dr-0812
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Modrá knižka;;VIII-/VIII;UIAA;20;;;;;48.983735;20.771147;tak;;;sk-0065;dr-0813
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Všetko alebo nič;;VIII-;UIAA;22;9;;;;48.983735;20.771147;tak;;;sk-0065;dr-0814
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Dabl;;VIII;UIAA;20;5;;;;48.983735;20.771147;tak;;;sk-0065;dr-0815
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Kamufláž;;VIII;UIAA;20;8;;;;48.983735;20.771147;tak;;;sk-0065;dr-0816
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Prešovské Requiem;;VIII;UIAA;16;8;;;;48.983735;20.771147;tak;;;sk-0065;dr-0817
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Rambo;;VIII/VIII+;UIAA;19;8;;;;48.983735;20.771147;tak;;;sk-0065;dr-0818
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Tomečkova;;VIII;UIAA;17;6;;;;48.983735;20.771147;tak;;;sk-0065;dr-0819
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Vybitá;;VIII+/IX-;UIAA;15;7;;;;48.983735;20.771147;tak;;;sk-0065;dr-0820
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Balet hviezd;;IX-;UIAA;20;7;;;;48.983735;20.771147;tak;;;sk-0065;dr-0821
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Bonjour France;;IX-/IX;UIAA;17;5;;;;48.983735;20.771147;tak;;;sk-0065;dr-0822
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Naviažte sa prosím;;IX-/IX;UIAA;;4;;;;48.983735;20.771147;tak;;;sk-0065;dr-0823
+Slanské vrchy;Drevenik;Peklo;Západný múr I;;Svitanie;;IX-;UIAA;27;11;;;;48.983735;20.771147;tak;;;sk-0065;dr-0824
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Spišský párok;;V;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0825
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Západná špára;;V;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0826
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Lámavý kút;;V+;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0827
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Vlašanka;;VI;UIAA;16;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0828
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Šamova;;VI;UIAA;17;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0829
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Širočina;;VI;UIAA;17;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0830
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Highway to hell;;VI+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0831
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pekelný raj;;VI+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0832
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pepek;;VI+;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0833
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Tobogan;;VI+;UIAA;17;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0834
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Pekelná dovolenka;;VII-;UIAA;17;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0835
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stradavia;;VII-;UIAA;17;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0836
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stagnácia;;VII/VII+;UIAA;14;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0837
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Mzda strachu;;VII+;UIAA;25;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0838
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Podlaha;;VII+;UIAA;16;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0839
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Večný dážď;;VII+;UIAA;25;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0840
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Popradská;;VIII-;UIAA;25;8;;;;48.983735;20.771147;tak;;;sk-0068;dr-0841
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Trip;;VIII-;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0842
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Čím ďalej, tým lepšie;;VIII-;UIAA;23;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0843
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Duniaci hrom;;VIII;UIAA;23;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0844
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Gule;;VIII;UIAA;23;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0845
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Hifi;;VIII;UIAA;18;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0846
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Oheň v oblakoch;;VIII;UIAA;15;5;;;;48.983735;20.771147;tak;;;sk-0068;dr-0847
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Hazardná hra;;VIII+/IX-;UIAA;23;8;;;;48.983735;20.771147;tak;;;sk-0068;dr-0848
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Indián;;VIII+/IX-;UIAA;24;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0849
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;JTPDFM memory;;VIII+;UIAA;22;6;;;;48.983735;20.771147;tak;;;sk-0068;dr-0850
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Kovanie reťaze;;VIII+;UIAA;15;4;;;;48.983735;20.771147;tak;;;sk-0068;dr-0851
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Prešovský smer;;VIII+;UIAA;25;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0852
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Spoločná Láska;;VIII+;UIAA;23;9;;;;48.983735;20.771147;tak;;;sk-0068;dr-0853
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Stratený v smeti;;VIII+;UIAA;23;8;;;;48.983735;20.771147;tak;;;sk-0068;dr-0854
+Slanské vrchy;Drevenik;Peklo;Západný múr II;;Zajtra to dám;;VIII+;UIAA;23;8;;;;48.983735;20.771147;tak;;;sk-0068;dr-0855
 Slanské vrchy;Drevenik;Červené previsy;Červené previsy;;Božskej Kája;;V;UIAA;;;;;;48.9797936;20.7810688;;;;sk-0069;dr-0856
 Slanské vrchy;Drevenik;Červené previsy;Červené previsy;;Kolmá;;V;UIAA;;;;;;48.979796;20.781073;;;;sk-0069;dr-0857
 Slanské vrchy;Drevenik;Červené previsy;Červené previsy;;Krátka;;V+;UIAA;;;;;;48.9797936;20.7810688;;;;sk-0069;dr-0858
