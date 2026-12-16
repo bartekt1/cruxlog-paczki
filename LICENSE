@@ -16,6 +16,10 @@ i publiczne udostępnianie, a także wykorzystywanie danych (w tym współrzędn
 nazw, wycen, opisów i numerów skał i dróg) w innych aplikacjach, serwisach,
 przewodnikach, mapach i bazach danych, odpłatnie lub nieodpłatnie.
 
+Wyjątek: położenia części skał pochodzą z OpenStreetMap (© OpenStreetMap
+contributors) i podlegają licencji Open Database License (ODbL):
+https://www.openstreetmap.org/copyright. Ograniczenia powyżej ich nie dotyczą.
+
 Zgody i pytania: cruxlogger@gmail.com
 
 ---
@@ -38,5 +42,9 @@ download or copy the whole database or a substantial part of it, to distribute o
 publish it, or to use the data (including coordinates, names, grades,
 descriptions and crag and route numbers) in other apps, services, guidebooks,
 maps or databases, whether for payment or free of charge.
+
+Exception: the positions of some crags come from OpenStreetMap (© OpenStreetMap
+contributors) and are available under the Open Database License (ODbL):
+https://www.openstreetmap.org/copyright. The restrictions above do not apply to them.
 
 Permissions and questions: cruxlogger@gmail.com
