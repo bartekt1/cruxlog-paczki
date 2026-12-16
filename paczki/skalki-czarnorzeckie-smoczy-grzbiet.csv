@@ -1,11 +1,11 @@
 ﻿Region;Rejon;Grupa;Skała;Sektor;Nazwa;Typ;Wycena;Skala_wycen;Długość;Przeloty;Autor;Rok;Opis;Lat;Lng;Przybliżone;Opis_skały;Dojście;ID_skały;ID_drogi
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Camel Franza;droga;V+;kr;10;3;;;;49.744335;21.782080;tak;;;sk-0020;dr-0205
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon;droga;VI.1;kr;14;5;;;;49.744335;21.782080;tak;;;sk-0020;dr-0206
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon Fest;droga;VI.2/2+;kr;12;3;;;;49.744335;21.782080;tak;;;sk-0020;dr-0207
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Nieruchome piaski;droga;VI.3;kr;12;4;;;;49.744335;21.782080;tak;;;sk-0020;dr-0208
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Myrmeleon;droga;VI.3+;kr;12;4;;;;49.744335;21.782080;tak;;;sk-0020;dr-0209
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Grządki dynamiczne;droga;VI.4+;kr;10;3;;;;49.744335;21.782080;tak;;;sk-0020;dr-0210
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Kompresjonał;droga;VI.5;kr;14;5;;;;49.744335;21.782080;tak;;;sk-0020;dr-0211
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Camel Franza;droga;V+;kr;10;3;;;;49.743947;21.782144;tak;;;sk-0020;dr-0205
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon;droga;VI.1;kr;14;5;;;;;;;;;sk-0020;dr-0206
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Bebzon Fest;droga;VI.2/2+;kr;12;3;;;;;;;;;sk-0020;dr-0207
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Nieruchome piaski;droga;VI.3;kr;12;4;;;;;;;;;sk-0020;dr-0208
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Myrmeleon;droga;VI.3+;kr;12;4;;;;;;;;;sk-0020;dr-0209
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Grządki dynamiczne;droga;VI.4+;kr;10;3;;;;;;;;;sk-0020;dr-0210
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Ogon;;Kompresjonał;droga;VI.5;kr;14;5;;;;;;;;;sk-0020;dr-0211
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Fetor;droga;VI+;kr;10;3;;;;49.743947;21.783538;tak;;;sk-0021;dr-0212
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Kapsula;droga;VI;kr;8;5;;;;;;;;;sk-0021;dr-0213
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Prawa Łapa;;Wszystko się wali;droga;VI+;kr;8;3;;;;;;;;;sk-0021;dr-0214
@@ -32,8 +32,8 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Putu;droga;VI.2
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Bawarka;droga;VI.2+;kr;8;3;;;;;;;;;sk-0024;dr-0235
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Nioko;droga;VI.3;kr;8;3;;;;;;;;;sk-0024;dr-0236
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczek;;Butelkowiec;droga;VI.3+;kr;8;3;;;;;;;;;sk-0024;dr-0237
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Rodowici Reptilianie;droga;VI.4/4+;kr;6;4;;;;49.744395;21.781801;tak;;;sk-0025;dr-0238
-Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Pola Niefilimów;droga;VI.4+;kr;6;4;;;;49.744395;21.781801;tak;;;sk-0025;dr-0239
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Rodowici Reptilianie;droga;VI.4/4+;kr;6;4;;;;49.744398;21.781855;tak;;;sk-0025;dr-0238
+Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczy Ząb;;Pola Niefilimów;droga;VI.4+;kr;6;4;;;;;;;;;sk-0025;dr-0239
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Cepelia;droga;VI+;kr;12;6;;;;49.744849;21.783538;tak;;;sk-0026;dr-0240
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Dziuplodokus;droga;VI.1;kr;12;6;;;;;;;;;sk-0026;dr-0241
 Pogórze Dynowskie;Skałki Czarnorzeckie;Smoczy Grzbiet;Smoczyca;;Skok z dywanu;droga;VI.1+;kr;12;6;;;;;;;;;sk-0026;dr-0242
