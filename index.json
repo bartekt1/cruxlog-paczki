@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-16T08:56:32.991Z",
+  "updated": "2026-12-16T09:01:39.054Z",
   "packs": [
     {
       "id": "skalki-czarnorzeckie-kamieniec",
@@ -9,12 +9,12 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 11,
       "routes": 148,
-      "version": 1,
-      "sha1": "7ea9fa32fe9803a70743925374d60345ac9aa2a9",
-      "bytes": 19753,
+      "version": 2,
+      "sha1": "e4073c09b5cf92a8529e4a3fcca80d90ae5b2848",
+      "bytes": 19795,
       "file": "paczki/skalki-czarnorzeckie-kamieniec.csv",
       "bbox": [
-        21.784586,
+        21.784535,
         49.742192,
         21.78625,
         49.742927
@@ -45,13 +45,13 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 7,
       "routes": 38,
-      "version": 1,
-      "sha1": "1feaf208170be86baa01d505703a94c1f8a7e369",
-      "bytes": 5025,
+      "version": 2,
+      "sha1": "4b007e615742bd8947e4f9d903748d72b69f5ed2",
+      "bytes": 5193,
       "file": "paczki/skalki-czarnorzeckie-smoczy-grzbiet.csv",
       "bbox": [
         21.781855,
-        49.743761,
+        49.743947,
         21.783827,
         49.745035
       ]
