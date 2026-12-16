@@ -1,6 +1,6 @@
 # Paczki skał CragNote
 
-Paczki skał i dróg do pobrania w aplikacji CragNote (dawniej Cruxlog; Ustawienia › Paczki skał). Wszystkie dane są własne, zebrane w terenie, bez treści z przewodników i serwisów.
+Paczki skał i dróg do pobrania w aplikacji CragNote (dawniej Cruxlog; Ustawienia › Paczki skał). Wszystkie dane są własne, zebrane w terenie, bez treści z przewodników i serwisów. Położenia części skał: © OpenStreetMap contributors, licencja ODbL (https://www.openstreetmap.org/copyright).
 
 **Prawa:** baza jest własnością autora CragNote i jest chroniona jako baza danych. Udostępniono ją tylko do pobierania paczek w aplikacji CragNote. Kopiowanie bazy lub jej części i używanie danych w innych aplikacjach, serwisach, przewodnikach czy mapach wymaga pisemnej zgody (szczegóły: `LICENSE`, kontakt: kontakt@cragnote.app).
 
