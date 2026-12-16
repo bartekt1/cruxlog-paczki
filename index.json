@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-16T11:05:05.897Z",
+  "updated": "2026-12-16T12:30:08.186Z",
   "packs": [
     {
       "id": "skalki-czarnorzeckie-kamieniec",
@@ -9,15 +9,15 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 11,
       "routes": 148,
-      "version": 4,
-      "sha1": "e4073c09b5cf92a8529e4a3fcca80d90ae5b2848",
-      "bytes": 19795,
+      "version": 5,
+      "sha1": "ca243a4397f9ec68525e3a4f27e83fdb4869b9a5",
+      "bytes": 19933,
       "file": "paczki/skalki-czarnorzeckie-kamieniec.csv",
       "bbox": [
-        21.784535,
+        21.784447,
         49.742192,
         21.78625,
-        49.742927
+        49.742636
       ]
     },
     {
@@ -27,15 +27,15 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 8,
       "routes": 56,
-      "version": 3,
-      "sha1": "ca31eeec8665af59410a6a4e33e34c66e32d5efc",
-      "bytes": 7668,
+      "version": 4,
+      "sha1": "12a78023620fabfcbc3153da5ab29769643b308e",
+      "bytes": 8367,
       "file": "paczki/skalki-czarnorzeckie-przelom-marcinka.csv",
       "bbox": [
+        21.793168,
+        49.741356,
         21.79552,
-        49.741389,
-        21.795556,
-        49.741542
+        49.741714
       ]
     },
     {
@@ -45,15 +45,15 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 7,
       "routes": 38,
-      "version": 4,
-      "sha1": "4b007e615742bd8947e4f9d903748d72b69f5ed2",
-      "bytes": 5193,
+      "version": 5,
+      "sha1": "dee9f78238906352cee559ec3c639afe6c3cc8ba",
+      "bytes": 5622,
       "file": "paczki/skalki-czarnorzeckie-smoczy-grzbiet.csv",
       "bbox": [
-        21.781855,
-        49.743947,
-        21.783827,
-        49.745035
+        21.781815,
+        49.744323,
+        21.782382,
+        49.74439
       ]
     },
     {
@@ -63,9 +63,9 @@
       "area": "Skałki Czarnorzeckie",
       "crags": 10,
       "routes": 144,
-      "version": 1,
-      "sha1": "4bba32a1aeb5d1e8d5aec9d86291599e117bdb74",
-      "bytes": 18229,
+      "version": 2,
+      "sha1": "174c8ddbfa221139f38404449dc72eca32104ff2",
+      "bytes": 18352,
       "file": "paczki/skalki-czarnorzeckie-sokoli-grzbiet.csv",
       "bbox": [
         21.820233,
@@ -117,14 +117,14 @@
       "area": "Drevenik",
       "crags": 5,
       "routes": 91,
-      "version": 1,
-      "sha1": "281798016a2036b4bfc43650ed992d06a1f7544b",
-      "bytes": 11213,
+      "version": 2,
+      "sha1": "d94d9500f09c81936667c5644efe47d69929d19c",
+      "bytes": 11031,
       "file": "paczki/drevenik-peklo.csv",
       "bbox": [
-        20.7711473,
+        20.771147,
         48.983735,
-        20.7711473,
+        20.771147,
         48.983735
       ]
     },
@@ -135,14 +135,14 @@
       "area": "Drevenik",
       "crags": 19,
       "routes": 249,
-      "version": 4,
-      "sha1": "df5e5c17a6d1e33a48aeda4982ee1e8665bd37e2",
-      "bytes": 29789,
+      "version": 5,
+      "sha1": "79c3bc4520a9e1cdcb1fc39f23a7c1fff55cebf9",
+      "bytes": 30270,
       "file": "paczki/drevenik-raj.csv",
       "bbox": [
-        20.774251,
-        48.9857689,
-        20.7762811,
+        20.7745637,
+        48.98578,
+        20.776523,
         48.9883753
       ]
     }

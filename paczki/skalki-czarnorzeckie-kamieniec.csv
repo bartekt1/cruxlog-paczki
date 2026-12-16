@@ -4,9 +4,9 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Gdy niebo granat ści
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Thorin Dębowa Tarcza;droga;VI.4+;kr;12;4;;;;;;;;;sk-0001;dr-0003
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Dębowe Mocne;droga;VI.5/5+;kr;12;4;;;;;;;;;sk-0001;dr-0004
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bąbel;;Błysk martwego horyzontu;droga;VI.5+/6;kr;14;6;;;;;;;;;sk-0001;dr-0005
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Bombą w parlament;droga;VI.2+;kr;10;5;;;;49.742282;21.784535;tak;;;sk-0002;dr-0006
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Brzoza morderca;droga;VI.2+;kr;10;6;;;;49.742282;21.784535;tak;;;sk-0002;dr-0007
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Sztuczna mgła;droga;VI.5;kr;10;5;;;;49.742282;21.784535;tak;;;sk-0002;dr-0008
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Bombą w parlament;droga;VI.2+;kr;10;5;;;;49.742339;21.784447;;;;sk-0002;dr-0006
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Brzoza morderca;droga;VI.2+;kr;10;6;;;;49.742339;21.784447;;;;sk-0002;dr-0007
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Bloki pod Krowią;;Sztuczna mgła;droga;VI.5;kr;10;5;;;;49.742339;21.784447;;;;sk-0002;dr-0008
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Kancik mutancik;droga;VI.1;kr;8;2;;;;49.742543;21.78509;;;;sk-0003;dr-0009
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Bulinki;droga;VI.1+;kr;8;3;;;;;;;;;sk-0003;dr-0010
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Eigerek;;Muminki;droga;VI.1+;kr;8;3;;;;;;;;;sk-0003;dr-0011
@@ -117,14 +117,14 @@ Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Happy Dog;dr
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Batman;droga;VI.1+;kr;18;4;;;;;;;;;sk-0009;dr-0116
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Tuf uff uff;droga;VI.1+;kr;14;5;;;;;;;;;sk-0009;dr-0117
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Prawe Zamczysko;;Dziecinada;droga;VI.2;kr;18;9;;;;;;;;;sk-0009;dr-0118
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Ośmiolatek, czyli ślady Agaty;droga;V;kr;8;;;;;49.742927;21.785238;tak;;;sk-0010;dr-0119
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Tarciowy Filarek;droga;VI+;kr;10;;;;;;;;;;sk-0010;dr-0120
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Syndrom Machnickiego;droga;VI.1;kr;8;;;;;;;;;;sk-0010;dr-0121
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Na pocieszenie;droga;VI.2;kr;8;3;;;;;;;;;sk-0010;dr-0122
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Copoceby;droga;VI.3;kr;8;4;;;;;;;;;sk-0010;dr-0123
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Rota dydaktyczna;droga;VI.3+;kr;8;4;;;;;;;;;sk-0010;dr-0124
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Camyenecz;droga;VI.4;kr;8;4;;;;;;;;;sk-0010;dr-0125
-Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Wóz drabiniasty;droga;VI.4+;kr;8;3;;;;;;;;;sk-0010;dr-0126
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Ośmiolatek, czyli ślady Agaty;droga;V;kr;8;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0119
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Tarciowy Filarek;droga;VI+;kr;10;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0120
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Syndrom Machnickiego;droga;VI.1;kr;8;;;;;49.742448;21.785273;tak;;;sk-0010;dr-0121
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Na pocieszenie;droga;VI.2;kr;8;3;;;;49.742448;21.785273;tak;;;sk-0010;dr-0122
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Copoceby;droga;VI.3;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0123
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Rota dydaktyczna;droga;VI.3+;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0124
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Camyenecz;droga;VI.4;kr;8;4;;;;49.742448;21.785273;tak;;;sk-0010;dr-0125
+Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Skała pod Wieżą;;Wóz drabiniasty;droga;VI.4+;kr;8;3;;;;49.742448;21.785273;tak;;;sk-0010;dr-0126
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Północna rynna;droga;III;kr;12;;;;;49.742519;21.785238;;;;sk-0011;dr-0127
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Północna rysa;droga;V+;kr;12;4;;;;;;;;;sk-0011;dr-0128
 Pogórze Dynowskie;Skałki Czarnorzeckie;Kamieniec;Słoneczna Turnia;;Środkowa rysa;droga;V+;kr;15;5;;;;;;;;;sk-0011;dr-0129

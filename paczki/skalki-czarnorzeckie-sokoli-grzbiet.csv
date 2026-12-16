@@ -1,13 +1,13 @@
 ﻿Region;Rejon;Grupa;Skała;Sektor;Nazwa;Typ;Wycena;Skala_wycen;Długość;Przeloty;Autor;Rok;Opis;Lat;Lng;Przybliżone;Opis_skały;Dojście;ID_skały;ID_drogi
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Obelisk;;Plecak;droga;V-;kr;10;2;;;;49.740437;21.820829;;;;sk-0027;dr-0243
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Mniszek lekarski;droga;VI+;kr;10;3;;;;49.741124;21.822465;tak;;;sk-0028;dr-0244
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Wino mszalne;droga;VI.1+;kr;10;4;;;;;;;;;sk-0028;dr-0245
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Czarny rycerz;droga;VI.1+;kr;10;4;;;;;;;;;sk-0028;dr-0246
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;W imię ojca;droga;VI.2;kr;10;4;;;;;;;;;sk-0028;dr-0247
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Sekret mnicha;droga;VI.2+;kr;10;4;;;;;;;;;sk-0028;dr-0248
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Ciemna strona mocy;droga;VI.3;kr;10;5;;;;;;;;;sk-0028;dr-0249
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Cud dotyku;droga;VI.4;kr;10;4;;;;;;;;;sk-0028;dr-0250
-Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Zacierka z bromem;droga;VI.5;kr;10;5;;;;;;;;;sk-0028;dr-0251
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Mniszek lekarski;droga;VI+;kr;10;3;;;;49.740558;21.821150;;;;sk-0028;dr-0244
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Wino mszalne;droga;VI.1+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0245
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Czarny rycerz;droga;VI.1+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0246
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;W imię ojca;droga;VI.2;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0247
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Sekret mnicha;droga;VI.2+;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0248
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Ciemna strona mocy;droga;VI.3;kr;10;5;;;;49.740558;21.821150;;;;sk-0028;dr-0249
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Cud dotyku;droga;VI.4;kr;10;4;;;;49.740558;21.821150;;;;sk-0028;dr-0250
+Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Czarny Mnich;;Zacierka z bromem;droga;VI.5;kr;10;5;;;;49.740558;21.821150;;;;sk-0028;dr-0251
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Rynna beskidników;droga;II;kr;12;;;;;49.740718;21.821367;;;;sk-0029;dr-0252
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Skutek uboczny;droga;VI-;kr;12;7;;;;;;;;;sk-0029;dr-0253
 Pogórze Dynowskie;Skałki Czarnorzeckie;Sokoli Grzbiet;Demon;;Żyłka słoneczna;droga;VI+;kr;12;6;;;;;;;;;sk-0029;dr-0254
