@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-10-27T07:59:37.290Z",
+  "updated": "2026-12-16T08:56:32.991Z",
   "packs": [
     {
       "id": "skalki-czarnorzeckie-kamieniec",
@@ -135,9 +135,9 @@
       "area": "Drevenik",
       "crags": 19,
       "routes": 249,
-      "version": 1,
-      "sha1": "b4b3b0948b4ae8848438e59fa062622b0537dc27",
-      "bytes": 29830,
+      "version": 2,
+      "sha1": "df5e5c17a6d1e33a48aeda4982ee1e8665bd37e2",
+      "bytes": 29789,
       "file": "paczki/drevenik-raj.csv",
       "bbox": [
         20.774251,
